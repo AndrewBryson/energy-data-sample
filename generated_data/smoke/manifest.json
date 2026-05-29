@@ -1,0 +1,32 @@
+{
+  "profile": "smoke",
+  "seed": 42,
+  "generated_at": "2026-05-29T12:57:42Z",
+  "files": {
+    "substations.csv.gz": 12,
+    "circuits.csv.gz": 48,
+    "transformers.csv.gz": 24,
+    "scada_telemetry.csv.gz": 500,
+    "load_dispatch.csv.gz": 250,
+    "frequency_events.csv.gz": 12,
+    "smart_meters.csv.gz": 200,
+    "hh_consumption.csv.gz": 2000,
+    "network_incidents.csv.gz": 100,
+    "reliability_kpis.csv.gz": 20,
+    "work_orders.csv.gz": 300,
+    "engineers.csv.gz": 50,
+    "customer_accounts.csv.gz": 200,
+    "market_settlements.csv.gz": 1000,
+    "carbon_intensity.csv.gz": 200,
+    "corporate_emissions.csv.gz": 30,
+    "riio_reporting.csv.gz": 20,
+    "capital_projects.csv.gz": 40,
+    "renewable_sites.csv.gz": 60,
+    "bess_sites.csv.gz": 20,
+    "weather_observations.csv.gz": 240,
+    "document_register.csv.gz": 300,
+    "semantic_document_chunks.csv.gz": 3000,
+    "document_relationships.csv.gz": 500,
+    "contract_correspondence_metadata.csv.gz": 120
+  }
+}

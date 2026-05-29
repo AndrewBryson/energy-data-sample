@@ -1,0 +1,32 @@
+{
+  "profile": "full",
+  "seed": 42,
+  "generated_at": "2026-05-29T13:02:31Z",
+  "files": {
+    "substations.csv.gz": 400,
+    "circuits.csv.gz": 7500,
+    "transformers.csv.gz": 3000,
+    "scada_telemetry.csv.gz": 500000,
+    "load_dispatch.csv.gz": 100000,
+    "frequency_events.csv.gz": 150,
+    "smart_meters.csv.gz": 50000,
+    "hh_consumption.csv.gz": 1000000,
+    "network_incidents.csv.gz": 25000,
+    "reliability_kpis.csv.gz": 200,
+    "work_orders.csv.gz": 100000,
+    "engineers.csv.gz": 6000,
+    "customer_accounts.csv.gz": 50000,
+    "market_settlements.csv.gz": 500000,
+    "carbon_intensity.csv.gz": 35000,
+    "corporate_emissions.csv.gz": 300,
+    "riio_reporting.csv.gz": 50,
+    "capital_projects.csv.gz": 1000,
+    "renewable_sites.csv.gz": 2000,
+    "bess_sites.csv.gz": 500,
+    "weather_observations.csv.gz": 87600,
+    "document_register.csv.gz": 250000,
+    "semantic_document_chunks.csv.gz": 2000000,
+    "document_relationships.csv.gz": 500000,
+    "contract_correspondence_metadata.csv.gz": 100000
+  }
+}
